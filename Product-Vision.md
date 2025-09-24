@@ -26,7 +26,7 @@ Main customers and users are members of the Bank of Estonia’s IT department (I
 
 ---
 
-## 4. Product Vision Summary (Moore’s Template)
+## 4. Moore’s Template
 
 **FOR** Eesti Pank’s IT Operations, Accounting, and Supporting IT departments  
 **WHO** struggle with fragmented, outdated, and manually maintained server configuration data  
