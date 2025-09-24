@@ -1,4 +1,4 @@
-| **Use Case UC-01** | **Name / Identifier:** Schedule Automated Data Synchronization |
+| **Use Case UC-01** | Schedule Automated Data Synchronization |
 |---|---|
 | **Related requirements:** | - Feature 1: As an IT administrator, I want the system to schedule regular updates (for example nightly sync) so that data is never outdated.<br>- Feature 3: As an IT administrator, I want gathered data automatically populated into Jira Asset Manager objects so I can use Jira's native asset tracking features.<br>- Feature 3: As an IT administrator, I want Jira Asset Manager to keep records synchronized with new data so that I never see outdated information. |
 | **Initiating actor:** | IT administrator |
@@ -11,7 +11,7 @@
 
 
 
-| **Use Case UC-02** | **Name / Identifier:** Find Servers Using Filters |
+| **Use Case UC-02** | Find Servers Using Filters |
 |---|---|
 | **Related requirements:** | - Feature 4: As an end user, I want to search servers by OS version, department, or lifecycle status so that I can quickly find what I need.<br>- Feature 4: As an end user, I want to filter servers by OS version, department, or lifecycle status so that I can quickly find what I need.<br>- Feature 6: As the IT Infrastructure Manager, I want a consolidated dashboard that lists hardware details, OS, software, and purchase dates so I can plan renewals. |
 | **Initiating actor:** | End User (IT staff, IT Infrastructure Managers, etc.) |
