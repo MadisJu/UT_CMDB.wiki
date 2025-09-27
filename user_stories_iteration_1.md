@@ -47,7 +47,8 @@
 
 | Priority      | User Story                                                                                                                                 | Persona         | Scenario                                                  |
 | :------------ | :----------------------------------------------------------------------------------------------------------------------------------------- | :-------------- | :-------------------------------------------------------- |
-| **Must-have** | As an end user, I want to search and filter servers by OS version, department, or lifecycle status so that I can quickly find what I need.       | End User        | Example: Find all Windows 2012 servers to plan upgrades.  |
+| **Must-have** | As an end user, I want to filter servers by OS version, department, or lifecycle status so that I can quickly find what I need.       | End User        | Example: Find all Windows 2012 servers to plan upgrades.  |
+| **Must-have** | As an end user, I want to search servers by OS version, department, or lifecycle status so that I can quickly find what I need.       | End User        | Example: Find all Windows 2012 servers to plan upgrades.  |
 | **Should-have**| As an end user, I want to generate lifecycle reports (e.g., end-of-support dates) so I can plan migrations and renewals.                         | End User        | Used during quarterly IT planning meetings.               |
 | **Should-have**| As an IT administrator, I want Jira to create automated dashboards showing hardware and software status so that I can monitor overall health.      | IT Administrator| Daily dashboard check by IT team.                         |
 | **Could-have** | As an IT administrator, I want Jira to notify me when license expiration or support end dates approach so that I can act early.                   | IT Administrator| Avoids service downtime.                                  |
