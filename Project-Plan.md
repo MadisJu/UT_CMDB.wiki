@@ -24,7 +24,6 @@ Documentation: All decisions and updates logged in the Project Wiki and GitHub I
 
 ## Work process
 
-🛠️ 3. Work Process
 a. Customer Understanding
 Materials: Executive Summary, Architecture Diagram (Lucidchart), Feature List.
 
