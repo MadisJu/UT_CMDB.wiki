@@ -102,6 +102,7 @@ Define non-functional requirements (e.g. uptime, latency)
 Create use case diagrams and sequence flows
 
 Iteration 3: More functionality
+
 Add support for Windows and Solaris systems
 
 Implement asset change tracking and audit logs
