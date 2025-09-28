@@ -9,6 +9,7 @@
 
 ---
 
+<a id="FR-1"></a>
 ## Feature 1 - Automatic Data Collection
 
 | Priority      | User Story                                                                                                                              | Persona         | Scenario                                                                   |
@@ -33,6 +34,7 @@
 
 ---
 
+<a id="FR-3"></a>
 ## Feature 3 - Data Consolidation in Jira Asset Manager
 
 | Priority      | User Story                                                                                                                            | Persona         | Scenario                                        |
@@ -43,6 +45,7 @@
 
 ---
 
+<a id="FR-4"></a>
 ## Feature 4 - Search, Filtering & Reporting
 
 | Priority      | User Story                                                                                                                                 | Persona         | Scenario                                                  |
@@ -65,6 +68,7 @@
 
 ---
 
+<a id="FR-6"></a>
 ## Feature 6 - Visualization & Dashboards
 
 | Priority      | User Story                                                                                                                              | Persona                   | Scenario                                            |
