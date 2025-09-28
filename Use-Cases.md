@@ -1,3 +1,4 @@
+## UC-01
 | **Use Case UC-01** | Schedule Automated Data Synchronization |
 |---|---|
 | **Related requirements:** | - Feature 1: As an IT administrator, I want the system to schedule regular updates (for example nightly sync) so that data is never outdated.<br>- Feature 3: As an IT administrator, I want gathered data automatically populated into Jira Asset Manager objects so I can use Jira's native asset tracking features.<br>- Feature 3: As an IT administrator, I want Jira Asset Manager to keep records synchronized with new data so that I never see outdated information. |
@@ -10,7 +11,7 @@
 | **Flow of Events for Extensions (Alternate Scenarios):** | → 5a. The IT Administrator enters an invalid time format (for example "25:00") or leaves a required field blank.<br>← 5b. Upon saving, the system detects the validation error, highlights the incorrect field, and displays an inline error message (for example "Time must be in HH:MM format."). The use case returns to step 5 for correction.<br><br>→ 6a. System fails to save schedule: Due to a database or network error, the schedule cannot be saved.<br>← 6b. The system displays a clear error message (for example "Error: Could not save the schedule. Please try again later.") and the system state remains unchanged. |
 
 
-
+## UC-02
 | **Use Case UC-02** | Find Servers Using Filters |
 |---|---|
 | **Related requirements:** | - Feature 4: As an end user, I want to search servers by OS version, department, or lifecycle status so that I can quickly find what I need.<br>- Feature 4: As an end user, I want to filter servers by OS version, department, or lifecycle status so that I can quickly find what I need.<br>- Feature 6: As the IT Infrastructure Manager, I want a consolidated dashboard that lists hardware details, OS, software, and purchase dates so I can plan renewals. |
