@@ -49,6 +49,7 @@ Related use cases: [UC-1](https://github.com/MadisJu/UT_CMDB/wiki/Use-cases#UC-1
 
 <a id="FR-4"></a>
 ## Feature 4 - Search, Filtering & Reporting
+Related use cases: [UC-2](https://github.com/MadisJu/UT_CMDB/wiki/Use-cases#UC-2) , [UC-3](https://github.com/MadisJu/UT_CMDB/wiki/Use-cases#UC-3)
 
 | Priority      | User Story                                                                                                                                 | Persona         | Scenario                                                  |
 | :------------ | :----------------------------------------------------------------------------------------------------------------------------------------- | :-------------- | :-------------------------------------------------------- |
@@ -72,6 +73,7 @@ Related use cases: [UC-1](https://github.com/MadisJu/UT_CMDB/wiki/Use-cases#UC-1
 
 <a id="FR-6"></a>
 ## Feature 6 - Visualization & Dashboards
+Related use cases: [UC-2](https://github.com/MadisJu/UT_CMDB/wiki/Use-cases#UC-2) , [UC-3](https://github.com/MadisJu/UT_CMDB/wiki/Use-cases#UC-3)
 
 | Priority      | User Story                                                                                                                              | Persona                   | Scenario                                            |
 | :------------ | :-------------------------------------------------------------------------------------------------------------------------------------- | :------------------------ | :-------------------------------------------------- |
