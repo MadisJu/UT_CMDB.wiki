@@ -11,6 +11,7 @@
 
 <a id="FR-1"></a>
 ## Feature 1 - Automatic Data Collection
+Related use cases: [UC-1](https://github.com/MadisJu/UT_CMDB/wiki/Use-cases#UC-1)
 
 | Priority      | User Story                                                                                                                              | Persona         | Scenario                                                                   |
 | :------------ | :-------------------------------------------------------------------------------------------------------------------------------------- | :-------------- | :------------------------------------------------------------------------- |
@@ -36,6 +37,7 @@
 
 <a id="FR-3"></a>
 ## Feature 3 - Data Consolidation in Jira Asset Manager
+Related use cases: [UC-1](https://github.com/MadisJu/UT_CMDB/wiki/Use-cases#UC-1)
 
 | Priority      | User Story                                                                                                                            | Persona         | Scenario                                        |
 | :------------ | :------------------------------------------------------------------------------------------------------------------------------------ | :-------------- | :---------------------------------------------- |
