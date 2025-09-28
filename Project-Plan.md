@@ -97,9 +97,7 @@ Develop basic asset visualization dashboard
 
 Integrate Jira Assets API for external asset sync
 
-Define non-functional requirements (e.g. uptime, latency)
-
-Create use case diagrams and sequence flows
+Define more non-functional requirements.
 
 Iteration 3: More functionality
 
