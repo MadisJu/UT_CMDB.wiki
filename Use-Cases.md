@@ -1,6 +1,6 @@
 | **Use Case UC-01** | Schedule Automated Data Synchronization |
 |---|---|
-| **Related requirements:** | - [[Feature-1-Automatic-Data-Collection]]: As an IT administrator, I want the system to schedule regular updates (for example nightly sync) so that data is never outdated.<br>- Feature 3: As an IT administrator, I want gathered data automatically populated into Jira Asset Manager objects so I can use Jira's native asset tracking features.<br>- Feature 3: As an IT administrator, I want Jira Asset Manager to keep records synchronized with new data so that I never see outdated information. |
+| **Related requirements:** | - [[Feature 1|Functional-requirements#feature-1-automatic-data-collection]]: As an IT administrator, I want the system to schedule regular updates (for example nightly sync) so that data is never outdated.<br>- Feature 3: As an IT administrator, I want gathered data automatically populated into Jira Asset Manager objects so I can use Jira's native asset tracking features.<br>- Feature 3: As an IT administrator, I want Jira Asset Manager to keep records synchronized with new data so that I never see outdated information. |
 | **Initiating actor:** | IT administrator |
 | **Actor's goal:** | To configure the system to automatically discover and update server information in the Jira CMDB on a recurring schedule, ensuring data is always current without manual work. |
 | **Participating actors:** | None |
