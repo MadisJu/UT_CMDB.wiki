@@ -1,7 +1,7 @@
 ## UC-01
 | **Use Case UC-01** | Schedule Automated Data Synchronization |
 |---|---|
-| **Related requirements:** | - Feature 1: As an IT administrator, I want the system to schedule regular updates (for example nightly sync) so that data is never outdated.<br>- Feature 3: As an IT administrator, I want gathered data automatically populated into Jira Asset Manager objects so I can use Jira's native asset tracking features.<br>- Feature 3: As an IT administrator, I want Jira Asset Manager to keep records synchronized with new data so that I never see outdated information. |
+| **Related requirements:** | - [Feature 1](https://github.com/MadisJu/UT_CMDB/wiki/Functional-requirements#FR-1): As an IT administrator, I want the system to schedule regular updates (for example nightly sync) so that data is never outdated.<br>- [Feature 3](https://github.com/MadisJu/UT_CMDB/wiki/Functional-requirements#FR-3): As an IT administrator, I want gathered data automatically populated into Jira Asset Manager objects so I can use Jira's native asset tracking features.<br>- [Feature 3](https://github.com/MadisJu/UT_CMDB/wiki/Functional-requirements#FR-3): As an IT administrator, I want Jira Asset Manager to keep records synchronized with new data so that I never see outdated information. |
 | **Initiating actor:** | IT administrator |
 | **Actor's goal:** | To configure the system to automatically discover and update server information in the Jira CMDB on a recurring schedule, ensuring data is always current without manual work. |
 | **Participating actors:** | None |
@@ -10,8 +10,6 @@
 | **Flow of events for Main Success Scenario:** | → 1. IT Administrator navigates to the "Scheduler" configuration panel in the system.<br>← 2. The system displays existing data synchronization schedules and an option to create a new one.<br>→ 3. IT Administrator selects the option to "Create New Schedule."<br>← 4. The system presents a form for scheduling details (for example schedule name, frequency, time).<br>→ 5. IT Administrator enters details for a nightly sync: Name: "Nightly Server Sync", Frequency: "Daily", Time: "02:00"<br>→ 6. IT Administrator saves the new schedule.<br>← 7. The system validates the inputs, saves the configuration, and displays a confirmation message: "Schedule 'Nightly Server Sync' created successfully." The new schedule is now listed as active. |
 | **Flow of Events for Extensions (Alternate Scenarios):** | → 5a. The IT Administrator enters an invalid time format (for example "25:00") or leaves a required field blank.<br>← 5b. Upon saving, the system detects the validation error, highlights the incorrect field, and displays an inline error message (for example "Time must be in HH:MM format."). The use case returns to step 5 for correction.<br><br>→ 6a. System fails to save schedule: Due to a database or network error, the schedule cannot be saved.<br>← 6b. The system displays a clear error message (for example "Error: Could not save the schedule. Please try again later.") and the system state remains unchanged. |
 Functional requirements covered:
-- [FR-1: Create Configuration Item](https://github.com/MadisJu/UT_CMDB/wiki/Functional-requirements#FR-1)
-- [FR-3: Edit Configuration Item](https://github.com/MadisJu/UT_CMDB/wiki/Functional-requirements#FR-3)
 
 
 ## UC-02
