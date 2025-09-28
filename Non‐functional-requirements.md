@@ -1,1 +1,11 @@
-# fuirst
+## Non-Functional Requirements
+
+| Priority      | User Story                                                                                                                                     | Persona          | Scenario                                                                 |
+| :------------ | :-------------------------------------------------------------------------------------------------------------------------------------------- | :--------------- | :------------------------------------------------------------------------------------ |
+| **Must-have** | As an IT administrator, I want the CMDB to synchronize data from all sources within **1 hour** of a scheduled or manual trigger so that information is always up to date. | IT Administrator | Verify by measuring average sync job duration and confirming updated data in Jira. |
+| **Must-have** | As a IT staff member, I want the CMDB service to be available at least **99.5% of business hours** (08:00–18:00, Mon–Fri) so that I can rely on it during work hours. | IT Staff         | Monitor uptime logs and calculate monthly availability percentage. |
+| **Must-have** | As a IT administrator, I want all data transfers between sources and Jira to use **encrypted connections** so data is protected in transit. | IT administrator | Check configuration of connections and verify encryption using security scans. |
+| **Must-have** | As a system owner, I want user access restricted by **Jira roles and permissions** and all Configuration items changes logged so we meet compliance requirements. | System Owner     | Verify audit logs exist for at least 12 months and confirm access control works as designed. |
+| **Should-have** | As an IT staff member, I want the Jira Asset Management interface to follow **standard Jira UI conventions** so that I can use the system without extra training. | IT Staff         | Perform usability check with new users. |
+| **Should-have** | As an IT administrator, I want the system to handle at least 10,000 Configuration items without performance degradation so that it supports future growth. | IT Administrator | Test system performance with mock data and measure response times (< 3 seconds per page load). |
+| **Must-have** | As a developer, I want all integration code and configuration documented and stored in **GitHub** so future teams have the opportunity to easily maintain and extend the solution. | Developer        | Check GitHub repo for documentation, issues, and code versioning. |
