@@ -24,7 +24,7 @@
 | **Flow of Events for Extensions (Alternate Scenarios):** | → 3a. The End User applies a combination of filters for which there are no matching results (for example an OS version that is not in use).<br>← 3b. The system displays a clear message within the results area, such as "No servers found matching your criteria." The applied filters remain visible for the user to modify.<br><br>← 2a. System experiences a data retrieval error: When the user first navigates to the view, the system is unable to connect to the database to fetch the asset list.<br>← 2b. The system displays a prominent error message, "Could not load server data. Please refresh the page or contact your administrator if the problem persists." |
 
 
-
+## UC-03
 | **Use Case UC-03** | View Infrastructure Health Dashboard |
 |---|---|
 | **Related requirements:** | - Feature 6: As the IT Infrastructure Manager, I want a consolidated dashboard that lists hardware details, OS, software, and purchase dates so that I can plan renewals.<br>- Feature 4: As an end user, I want to generate lifecycle reports (e.g., end-of-support dates) so I can plan migrations and renewals.<br>- Feature 4: As an IT administrator, I want Jira to create automated dashboards showing hardware and software status so that I can monitor overall health. |
