@@ -39,7 +39,7 @@ Task assignment: Managed via GitHub Projects board.
 
 Implementation: Madis-Julius executes tasks.
 
-Testing: Maybe lol.
+Testing: Kristjan.
 
 Code Review: Self-review with Madis-Julius's feedback if available.
 
