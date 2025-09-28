@@ -118,14 +118,14 @@ Conduct user testing and gather feedback
 
 Prepare deployment package and handover materials
 
-###Prioritization
+### Prioritization
 Priority    Description
 Must-Have    Agentless scraping, Jira integration, basic dashboard, VCS setup
 Should-Have    Agent-based support, audit logs, UI refinements
 Could-Have    Export to CSV/JSON, historical asset trends, REST API for external tools
 Won’t-Have    Mobile app or full SNMP support (out of scope for this phase)
 
-###Time Estimates
+### Time Estimates
 90% of tasks ≤ 16 hours
 
 No task > 40 hours
