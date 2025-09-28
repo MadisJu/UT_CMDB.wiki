@@ -1,3 +1,4 @@
+<a id="UC-1"></a>
 ## UC-01
 | **Use Case UC-01** | Schedule Automated Data Synchronization |
 |---|---|
@@ -12,6 +13,7 @@
 Functional requirements covered:
 
 
+<a id="UC-2"></a>
 ## UC-02
 | **Use Case UC-02** | Find Servers Using Filters |
 |---|---|
@@ -25,6 +27,7 @@ Functional requirements covered:
 | **Flow of Events for Extensions (Alternate Scenarios):** | → 3a. The End User applies a combination of filters for which there are no matching results (for example an OS version that is not in use).<br>← 3b. The system displays a clear message within the results area, such as "No servers found matching your criteria." The applied filters remain visible for the user to modify.<br><br>← 2a. System experiences a data retrieval error: When the user first navigates to the view, the system is unable to connect to the database to fetch the asset list.<br>← 2b. The system displays a prominent error message, "Could not load server data. Please refresh the page or contact your administrator if the problem persists." |
 
 
+<a id="UC-3"></a>
 ## UC-03
 | **Use Case UC-03** | View Infrastructure Health Dashboard |
 |---|---|
