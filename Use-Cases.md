@@ -15,7 +15,7 @@ Functional requirements covered:
 ## UC-02
 | **Use Case UC-02** | Find Servers Using Filters |
 |---|---|
-| **Related requirements:** | - Feature 4: As an end user, I want to search servers by OS version, department, or lifecycle status so that I can quickly find what I need.<br>- Feature 4: As an end user, I want to filter servers by OS version, department, or lifecycle status so that I can quickly find what I need.<br>- Feature 6: As the IT Infrastructure Manager, I want a consolidated dashboard that lists hardware details, OS, software, and purchase dates so I can plan renewals. |
+| **Related requirements:** | - [Feature 4](https://github.com/MadisJu/UT_CMDB/wiki/Functional-requirements#FR-4): As an end user, I want to search servers by OS version, department, or lifecycle status so that I can quickly find what I need.<br>- [Feature 4](https://github.com/MadisJu/UT_CMDB/wiki/Functional-requirements#FR-4): As an end user, I want to filter servers by OS version, department, or lifecycle status so that I can quickly find what I need.<br>- [Feature 6](https://github.com/MadisJu/UT_CMDB/wiki/Functional-requirements#FR-6): As the IT Infrastructure Manager, I want a consolidated dashboard that lists hardware details, OS, software, and purchase dates so I can plan renewals. |
 | **Initiating actor:** | End User (IT staff, IT Infrastructure Managers, etc.) |
 | **Actor's goal:** | To quickly find a specific server or a group of servers that meet a set of criteria to support tasks like planning upgrades, troubleshooting or creating reports. |
 | **Participating actors:** | None |
@@ -28,7 +28,7 @@ Functional requirements covered:
 ## UC-03
 | **Use Case UC-03** | View Infrastructure Health Dashboard |
 |---|---|
-| **Related requirements:** | - Feature 6: As the IT Infrastructure Manager, I want a consolidated dashboard that lists hardware details, OS, software, and purchase dates so that I can plan renewals.<br>- Feature 4: As an end user, I want to generate lifecycle reports (e.g., end-of-support dates) so I can plan migrations and renewals.<br>- Feature 4: As an IT administrator, I want Jira to create automated dashboards showing hardware and software status so that I can monitor overall health. |
+| **Related requirements:** | - [Feature 6](https://github.com/MadisJu/UT_CMDB/wiki/Functional-requirements#FR-6): As the IT Infrastructure Manager, I want a consolidated dashboard that lists hardware details, OS, software, and purchase dates so that I can plan renewals.<br>- [Feature 4](https://github.com/MadisJu/UT_CMDB/wiki/Functional-requirements#FR-4): As an end user, I want to generate lifecycle reports (e.g., end-of-support dates) so I can plan migrations and renewals.<br>- [Feature 4](https://github.com/MadisJu/UT_CMDB/wiki/Functional-requirements#FR-4): As an IT administrator, I want Jira to create automated dashboards showing hardware and software status so that I can monitor overall health. |
 | **Initiating actor:** | IT Infrastructure Manager |
 | **Actor's goal:** | To get a quick, consolidated overview of the entire server infrastructure's status, health, and lifecycle to identify risks, plan renewals, and make strategic decisions. |
 | **Participating actors:** | None |
