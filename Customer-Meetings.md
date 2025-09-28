@@ -1,4 +1,4 @@
-### First Customer Meeting
+## First Customer Meeting
 
 **1. Date:** 18.09.2025
 
