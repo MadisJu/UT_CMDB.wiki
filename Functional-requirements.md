@@ -44,6 +44,8 @@ Related use cases: [UC-1](https://github.com/MadisJu/UT_CMDB/wiki/Use-cases#UC-1
 | **Must-have** | As an IT administrator, I want gathered data automatically populated into Jira Asset Manager objects so I can use Jira’s native asset tracking features. | IT Administrator| Jira is the single source of truth for assets.  |
 | **Must-have** | As an IT administrator, I want Jira Asset Manager to keep records synchronized with new data so that I never see outdated information.          | IT Administrator| No more manual merges of spreadsheets.            |
 | **Should-have**| As an IT administrator, I want missing or inconsistent data to be flagged so that I can correct it proactively.                             | IT Administrator| Prevents blind spots in asset tracking.           |
+| **Should-have** | As an IT administrator, I want to add new fields to asset records in Jira Asset Manager so that I can store additional information when needed. | IT Administrator | Allows flexibility to capture new types of data. |
+
 
 ---
 
