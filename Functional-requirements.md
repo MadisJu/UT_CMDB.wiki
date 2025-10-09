@@ -37,7 +37,7 @@ Related use cases: [UC-1](https://github.com/MadisJu/UT_CMDB/wiki/Use-cases#UC-1
 
 <a id="FR-3"></a>
 ## Feature 3 - Data Consolidation in Jira Asset Manager
-Related use cases: [UC-1](https://github.com/MadisJu/UT_CMDB/wiki/Use-cases#UC-1)
+Related use cases: [UC-1](https://github.com/MadisJu/UT_CMDB/wiki/Use-cases#UC-1), [UC-4](https://github.com/MadisJu/UT_CMDB/wiki/Use-cases#UC-4)
 
 | Priority      | User Story                                                                                                                            | Persona         | Scenario                                        |
 | :------------ | :------------------------------------------------------------------------------------------------------------------------------------ | :-------------- | :---------------------------------------------- |
