@@ -19,7 +19,7 @@ Each use case is documented separately and linked below.
 |----------------|-------------|-----------|
 | **Detailed Requirements PDF** | All use cases with full flow, alternate scenarios, and pre/postconditions | [`/docs/Iteration2-2.pdf`](https://github.com/MadisJu/UT_CMDB/blob/prod/docs/Iteration2-2.pdf) |
 | **Screenshot – UC-02 UI** | Prototype of Jira UI solution for requested objects | [`/docs/screenshots/UC-02_Filter_UI.png`](https://github.com/MadisJu/UT_CMDB/blob/prod/docs/screenshots/jira_ui.png) |
-| **Screenshots – UC-01 Execution** | Terminal and Jira views of automated synchronization | [`/docs/screenshots/scheduler_cli.png`](https://github.com/MadisJu/UT_CMDB/blob/prod/docs/screenshots/scheduler_cli.png) <br>[ `/docs/screenshots/worker_cli.png`](https://github.com/MadisJu/UT_CMDB/blob/prod/docs/screenshots/worker_cli.png) |
+| **Screenshots – UC-01 Execution** | Terminal views of automated synchronization | [`/docs/screenshots/scheduler_cli.png`](https://github.com/MadisJu/UT_CMDB/blob/prod/docs/screenshots/scheduler_cli.png) <br>[ `/docs/screenshots/worker_cli.png`](https://github.com/MadisJu/UT_CMDB/blob/prod/docs/screenshots/worker_cli.png) |
 ---
 
 ### Navigation
