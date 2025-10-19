@@ -3,20 +3,20 @@ Each use case is documented separately and linked below.
 
 | ID | Use Case Title | Type | Iteration | Status | Link |
 |----|----------------|------|------------|--------|------|
-| **UC-01** | [Perform Automated Data Synchronization](UC-01-Perform-Automated-Data-Synchronization) | Core | 2 | ✅ Completed | [UC-01 Page](UC-01-Perform-Automated-Data-Synchronization) |
-| **UC-02** | [Find Servers Using Filters](UC-02-Find-Servers-Using-Filters) | Core | 2 | ⚙️ In Progress – Mockups Added | [UC-02 Page](UC-02-Find-Servers-Using-Filters) |
-| **UC-03** | [View Infrastructure Health Dashboard](UC-03-View-Infrastructure-Health-Dashboard) | Supporting | 2 | ⚙️ In Progress – Mockups Added | [UC-03 Page](UC-03-View-Infrastructure-Health-Dashboard) |
-| **UC-04** | [Manage Asset Schema](UC-04-Manage-Asset-Schema) | Supporting | 3 | 🕓 Planned | [UC-04 Page](UC-04-Manage-Asset-Schema) |
+| **UC-01** | [Perform Automated Data Synchronization](UC-01-Perform-Automated-Data-Synchronization) | Core | 2 | Completed | [UC-01 Page](UC-01-Perform-Automated-Data-Synchronization) |
+| **UC-02** | [Find Servers Using Filters](UC-02-Find-Servers-Using-Filters) | Core | 2 | In Progress – Mockups Added | [UC-02 Page](UC-02-Find-Servers-Using-Filters) |
+| **UC-03** | [View Infrastructure Health Dashboard](UC-03-View-Infrastructure-Health-Dashboard) | Supporting | 2 | In Progress – Mockups Added | [UC-03 Page](UC-03-View-Infrastructure-Health-Dashboard) |
+| **UC-04** | [Manage Asset Schema](UC-04-Manage-Asset-Schema) | Supporting | 3 | Planned | [UC-04 Page](UC-04-Manage-Asset-Schema) |
 
 ---
 
-### 🔗 Navigation
+### Navigation
 - ← [Back to Project Wiki Home](Home)
 - Next: [UC-01 – Perform Automated Data Synchronization](UC-01-Perform-Automated-Data-Synchronization)
 
 ---
 
-### 🧠 Notes
+### Notes
 - UC-01 is fully implemented and verified.  
 - UC-02 and UC-03 include UI mockups linked within their respective pages.  
 - UC-04 is planned for Iteration 3 and will be detailed further in the next iteration.
