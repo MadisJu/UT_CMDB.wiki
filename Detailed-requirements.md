@@ -13,6 +13,17 @@ Each use case is documented separately and linked below.
 
 ---
 
+## Linked Artifacts
+
+| Artifact Type | Description | Location |
+|----------------|-------------|-----------|
+| **Detailed Requirements PDF** | All use cases with full flow, alternate scenarios, and pre/postconditions | [`/docs/Iteration2-2.pdf`](https://github.com/MadisJu/UT_CMDB/blob/prod/docs/Iteration2-2.pdf) |
+| **Mockup – UC-02 Filters** | Prototype of server filtering UI | [`/docs/mockups/UC-02_Filter_UI.png`](https://github.com/MadisJu/UT_CMDB/blob/prod/docs/mockups/UC-02_Filter_UI.png) |
+| **Mockup – UC-03 Dashboard** | Infrastructure Health Dashboard concept | [`/docs/mockups/UC-03_Dashboard_View.png`](https://github.com/MadisJu/UT_CMDB/blob/prod/docs/mockups/UC-03_Dashboard_View.png) |
+| **Screenshots – UC-01 Execution** | Terminal and Jira views of automated synchronization | [`/docs/screenshots/`](https://github.com/MadisJu/UT_CMDB/tree/prod/docs/screenshots) |
+
+---
+
 ### Navigation
 - ← [Back to Project Wiki Home](Home)
 - Next: [UC-01 – Perform Automated Data Synchronization](UC-01-Perform-Automated-Data-Synchronization)
