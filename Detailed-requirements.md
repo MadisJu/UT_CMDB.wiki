@@ -1,4 +1,4 @@
-> Detailed descriptions for each use case are available in the [Detailed_Requirements_Iteration2.pdf](../docs/Detailed_Requirements_Iteration2.pdf) document and in the [Use Cases](https://github.com/MadisJu/UT_CMDB/wiki/Use-cases) wiki section.
+> Detailed descriptions for each use case are available in the [Detailed_Requirements_Iteration2.pdf](https://github.com/MadisJu/UT_CMDB/blob/prod/docs/Iteration2-2.pdf) document and in the [Use Cases](https://github.com/MadisJu/UT_CMDB/wiki/Use-Cases) wiki section.
 
 
 This page lists all detailed use cases defined for the project.  
