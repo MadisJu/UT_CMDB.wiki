@@ -55,4 +55,4 @@
 
 **4. Agenda:**
 
-- We showed inital worker, scheduler and API integration to the client and he was happy with our progress
+- We showed inital worker, scheduler and API integration to the client and he was happy with our progress.
