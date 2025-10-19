@@ -26,4 +26,4 @@ Each use case is documented separately and linked below.
 ### Notes
 - UC-01 is fully implemented and verified.  
 - UC-02 include UI mockups linked within their respective pages.  
-- UC-04 is planned for Iteration 3 and will be detailed further in the next iteration.
+- UC-03 and UC-04 is planned for Iteration 3 and will be detailed further in the next iteration.
