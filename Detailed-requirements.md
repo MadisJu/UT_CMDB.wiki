@@ -3,10 +3,10 @@ Each use case is documented separately and linked below.
 
 | ID | Use Case Title | Type | Iteration | Status | Link |
 |----|----------------|------|------------|--------|------|
-| **UC-01** | [Perform Automated Data Synchronization](UC-01-Perform-Automated-Data-Synchronization) | Core | 2 | Completed | [UC-01](https://github.com/MadisJu/UT_CMDB/wiki/Use-cases#UC-1) |
-| **UC-02** | [Find Servers Using Filters](UC-02-Find-Servers-Using-Filters) | Core | 2 | In Progress – Mockups Added | [UC-02](https://github.com/MadisJu/UT_CMDB/wiki/Use-cases#UC-2) |
-| **UC-03** | [View Infrastructure Health Dashboard](UC-03-View-Infrastructure-Health-Dashboard) | Supporting | 2 | In Progress – Mockups Added | [UC-03](https://github.com/MadisJu/UT_CMDB/wiki/Use-cases#UC-3) |
-| **UC-04** | [Manage Asset Schema](UC-04-Manage-Asset-Schema) | Supporting | 3 | Planned | [UC-04](https://github.com/MadisJu/UT_CMDB/wiki/Use-cases#UC-4) |
+| **UC-01** | [Perform Automated Data Synchronization](https://github.com/MadisJu/UT_CMDB/wiki/Use-cases#UC-1) | Core | 2 | Completed | [UC-01](https://github.com/MadisJu/UT_CMDB/wiki/Use-cases#UC-1) |
+| **UC-02** | [Find Servers Using Filters](https://github.com/MadisJu/UT_CMDB/wiki/Use-cases#UC-2) | Core | 2 | In Progress – Mockups Added | [UC-02](https://github.com/MadisJu/UT_CMDB/wiki/Use-cases#UC-2) |
+| **UC-03** | [View Infrastructure Health Dashboard](https://github.com/MadisJu/UT_CMDB/wiki/Use-cases#UC-3) | Supporting | 2 | In Progress – Mockups Added | [UC-03](https://github.com/MadisJu/UT_CMDB/wiki/Use-cases#UC-3) |
+| **UC-04** | [Manage Asset Schema](https://github.com/MadisJu/UT_CMDB/wiki/Use-cases#UC-4) | Supporting | 3 | Planned | [UC-04](https://github.com/MadisJu/UT_CMDB/wiki/Use-cases#UC-4) |
 
 ---
 
