@@ -37,7 +37,7 @@ Related use cases: [UC-1](https://github.com/MadisJu/UT_CMDB/wiki/Use-cases#UC-1
 
 <a id="FR-3"></a>
 ## Feature 3 - Data Consolidation in Jira Asset Manager
-Related use cases: [UC-1](https://github.com/MadisJu/UT_CMDB/wiki/Use-cases#UC-1), [UC-4](https://github.com/MadisJu/UT_CMDB/wiki/Use-cases#UC-4)
+Related use cases: [UC-1](https://github.com/MadisJu/UT_CMDB/wiki/Use-cases#UC-1), [UC-5](https://github.com/MadisJu/UT_CMDB/wiki/Use-cases#UC-5)
 
 | Priority      | User Story                                                                                                                            | Persona         | Scenario                                        | Done by Jira |
 | :------------ | :------------------------------------------------------------------------------------------------------------------------------------ | :-------------- | :---------------------------------------------- | :------- |
@@ -51,7 +51,7 @@ Related use cases: [UC-1](https://github.com/MadisJu/UT_CMDB/wiki/Use-cases#UC-1
 
 <a id="FR-4"></a>
 ## Feature 4 - Search, Filtering & Reporting
-Related use cases: [UC-2](https://github.com/MadisJu/UT_CMDB/wiki/Use-cases#UC-2) , [UC-3](https://github.com/MadisJu/UT_CMDB/wiki/Use-cases#UC-3)
+Related use cases: [UC-2](https://github.com/MadisJu/UT_CMDB/wiki/Use-cases#UC-2) , [UC-3](https://github.com/MadisJu/UT_CMDB/wiki/Use-cases#UC-3) , [UC-4](https://github.com/MadisJu/UT_CMDB/wiki/Use-cases#UC-4)
 
 | Priority      | User Story                                                                                                                                 | Persona         | Scenario                                                  | Done by Jira |
 | :------------ | :----------------------------------------------------------------------------------------------------------------------------------------- | :-------------- | :-------------------------------------------------------- | :------- |
@@ -75,7 +75,7 @@ Related use cases: [UC-2](https://github.com/MadisJu/UT_CMDB/wiki/Use-cases#UC-2
 
 <a id="FR-6"></a>
 ## Feature 6 - Visualization & Dashboards
-Related use cases: [UC-2](https://github.com/MadisJu/UT_CMDB/wiki/Use-cases#UC-2) , [UC-3](https://github.com/MadisJu/UT_CMDB/wiki/Use-cases#UC-3)
+Related use cases: [UC-2](https://github.com/MadisJu/UT_CMDB/wiki/Use-cases#UC-2) , [UC-3](https://github.com/MadisJu/UT_CMDB/wiki/Use-cases#UC-3) , [UC-4](https://github.com/MadisJu/UT_CMDB/wiki/Use-cases#UC-4)
 
 | Priority      | User Story                                                                                                                              | Persona                   | Scenario                                            | Done by Jira |
 | :------------ | :-------------------------------------------------------------------------------------------------------------------------------------- | :------------------------ | :-------------------------------------------------- | :------- |
