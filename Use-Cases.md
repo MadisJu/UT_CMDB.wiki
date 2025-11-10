@@ -15,7 +15,7 @@
 ## UC-02
 | **Use Case UC-02** | Find Specific Server Using Search |
 |---|---|
-| **Related requirements:** | - [Feature 4](https://github.com/MadisJu/UT_CMDB/wiki/Functional-requirements#FR-4): As an end user, I want to **search** servers by OS version, department, or lifecycle status so that I can quickly find what I need.<br>- [Feature 6](https://github.com/MadisJu/UT_CMDB/wiki/Functional-requirements#FR-6): As the IT Infrastructure Manager, I want a consolidated dashboard... |
+| **Related requirements:** | - [Feature 4](https://github.com/MadisJu/UT_CMDB/wiki/Functional-requirements#FR-4): As an end user, I want to **search** servers by OS version, department, or lifecycle status so that I can quickly find what I need.<br>- [Feature 6](https://github.com/MadisJu/UT_CMDB/wiki/Functional-requirements#FR-6): As the IT Infrastructure Manager, I want a consolidated dashboard that lists hardware details, OS, software, and purchase dates so that I can plan renewals. |
 | **Initiating actor:** | End User (IT staff, IT Infrastructure Managers, etc.) |
 | **Actor's goal:** | To quickly find a **specific server** using a known identifier (e.g., hostname, IP address, asset tag). |
 | **Participating actors:** | None |
