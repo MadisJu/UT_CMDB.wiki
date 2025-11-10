@@ -28,7 +28,7 @@
 ## UC-03
 | **Use Case UC-03** | Filter Server List by Attributes |
 |---|---|
-| **Related requirements:** | - [Feature 2](https://github.com/MadisJu/UT_CMDB/wiki/Functional-requirements#FR-2): As a customer, I want to see information about servers used by supporting IT services...<br>- [Feature 4](https://github.com/MadisJu/UT_CMDB/wiki/Functional-requirements#FR-4): As an end user, I want to **filter** servers by OS version, department, or lifecycle status...<br>- [Feature 6](https://github.com/MadisJu/UT_CMDB/wiki/Functional-requirements#FR-6): As the IT Infrastructure Manager, I want a consolidated dashboard... |
+| **Related requirements:** | - [Feature 4](https://github.com/MadisJu/UT_CMDB/wiki/Functional-requirements#FR-4): As an end user, I want to **filter** servers by OS version, department, or lifecycle status...<br>- [Feature 6](https://github.com/MadisJu/UT_CMDB/wiki/Functional-requirements#FR-6): As the IT Infrastructure Manager, I want a consolidated dashboard that lists hardware details, OS, software, and purchase dates so that I can plan renewals. |
 | **Initiating actor:** | End User (IT staff, IT Infrastructure Managers, etc.) |
 | **Actor's goal:** | To find a **group of servers** that meet a set of criteria to support tasks like planning upgrades, troubleshooting or creating reports. |
 | **Participating actors:** | None |
