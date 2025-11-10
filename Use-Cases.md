@@ -13,21 +13,33 @@
 
 <a id="UC-2"></a>
 ## UC-02
-| **Use Case UC-02** | Find Servers Using Filters |
+| **Use Case UC-02** | Find Specific Server Using Search |
 |---|---|
-| **Related requirements:** | - [Feature 2](https://github.com/MadisJu/UT_CMDB/wiki/Functional-requirements#FR-2): As a customer, I want to see information about servers used by supporting IT services so I can monitor their status.<br>- [Feature 4](https://github.com/MadisJu/UT_CMDB/wiki/Functional-requirements#FR-4): As an end user, I want to search servers by OS version, department, or lifecycle status so that I can quickly find what I need.<br>- [Feature 4](https://github.com/MadisJu/UT_CMDB/wiki/Functional-requirements#FR-4): As an end user, I want to filter servers by OS version, department, or lifecycle status so that I can quickly find what I need.<br>- [Feature 6](https://github.com/MadisJu/UT_CMDB/wiki/Functional-requirements#FR-6): As the IT Infrastructure Manager, I want a consolidated dashboard that lists hardware details, OS, software, and purchase dates so I can plan renewals. |
+| **Related requirements:** | - [Feature 4](https://github.com/MadisJu/UT_CMDB/wiki/Functional-requirements#FR-4): As an end user, I want to **search** servers by OS version, department, or lifecycle status so that I can quickly find what I need.<br>- [Feature 6](https://github.com/MadisJu/UT_CMDB/wiki/Functional-requirements#FR-6): As the IT Infrastructure Manager, I want a consolidated dashboard... |
 | **Initiating actor:** | End User (IT staff, IT Infrastructure Managers, etc.) |
-| **Actor's goal:** | To quickly find a specific server or a group of servers that meet a set of criteria to support tasks like planning upgrades, troubleshooting or creating reports. |
+| **Actor's goal:** | To quickly find a **specific server** using a known identifier (e.g., hostname, IP address, asset tag). |
 | **Participating actors:** | None |
 | **Preconditions:** | - The End User is logged into Jira.<br>- The End User has permission to view assets in Jira Asset Manager.<br>- The CMDB contains server data that has been previously synchronized. |
-| **Postconditions:** | - On Success: The system displays a list of server objects that match the user's specified filter criteria.<br>- On Failure: The system's state is unchanged. |
-| **Flow of events for Main Success Scenario:** | → 1. End User navigates to the server inventory view within Jira Asset Manager.<br>← 2. The system displays a list of all server assets and filter controls (for example search bar, dropdowns for 'OS Version', 'Department').<br>→ 3. End User wants to find all Windows 2012 servers that need to be upgraded. They select "Windows Server 2012" from the 'OS Version' filter.<br>← 4. The system dynamically updates the list to show only servers running Windows Server 2012.<br>→ 5. End User further refines the search by selecting "Accounting" from the 'Department' filter.<br>← 6. The system again updates the list, now showing only Windows Server 2012 machines in the Accounting department. |
-| **Flow of Events for Extensions (Alternate Scenarios):** | → 3a. The End User applies a combination of filters for which there are no matching results (for example an OS version that is not in use).<br>← 3b. The system displays a clear message within the results area, such as "No servers found matching your criteria." The applied filters remain visible for the user to modify.<br><br>← 2a. System experiences a data retrieval error: When the user first navigates to the view, the system is unable to connect to the database to fetch the asset list.<br>← 2b. The system displays a prominent error message, "Could not load server data. Please refresh the page or contact your administrator if the problem persists." |
-
+| **Postconditions:** | - **On Success:** The system displays the details of the specific server object that matches the search query.<br>- **On Failure:** The system's state is unchanged. |
+| **Flow of events for Main Success Scenario:** | → 1. End User navigates to the server inventory view within Jira Asset Manager.<br>← 2. The system displays a list of all server assets and a prominent **search bar**.<br>→ 3. End User wants to find a specific server named "SRV-ACC-004".<br>→ 4. End User types "SRV-ACC-004" into the search bar.<br>← 5. The system dynamically updates the list to show only the server "SRV-ACC-004". The user can click it to see details. |
+| **Flow of Events for Extensions (Alternate Scenarios):** | → 3a. The End User enters a search term for which there are no matching results (e.g., "NonExistentServer").<br>← 3b. The system displays a clear message within the results area, such as "No servers found matching your criteria."<br><br>← 2a. System experiences a data retrieval error: When the user first navigates to the view, the system is unable to connect to the database to fetch the asset list.<br>← 2b. The system displays a prominent error message, "Could not load server data. Please refresh the page or contact your administrator if the problem persists." |
 
 <a id="UC-3"></a>
 ## UC-03
-| **Use Case UC-03** | View Infrastructure Health Dashboard |
+| **Use Case UC-03** | Filter Server List by Attributes |
+|---|---|
+| **Related requirements:** | - [Feature 2](https://github.com/MadisJu/UT_CMDB/wiki/Functional-requirements#FR-2): As a customer, I want to see information about servers used by supporting IT services...<br>- [Feature 4](https://github.com/MadisJu/UT_CMDB/wiki/Functional-requirements#FR-4): As an end user, I want to **filter** servers by OS version, department, or lifecycle status...<br>- [Feature 6](https://github.com/MadisJu/UT_CMDB/wiki/Functional-requirements#FR-6): As the IT Infrastructure Manager, I want a consolidated dashboard... |
+| **Initiating actor:** | End User (IT staff, IT Infrastructure Managers, etc.) |
+| **Actor's goal:** | To find a **group of servers** that meet a set of criteria to support tasks like planning upgrades, troubleshooting or creating reports. |
+| **Participating actors:** | None |
+| **Preconditions:** | - The End User is logged into Jira.<br>- The End User has permission to view assets in Jira Asset Manager.<br>- The CMDB contains server data that has been previously synchronized. |
+| **Postconditions:** | - **On Success:** The system displays a list of server objects that match the user's specified filter criteria.<br>- **On Failure:** The system's state is unchanged. |
+| **Flow of events for Main Success Scenario:** | → 1. End User navigates to the server inventory view within Jira Asset Manager.<br>← 2. The system displays a list of all server assets and **filter controls** (e.g., dropdowns for 'OS Version', 'Department').<br>→ 3. End User wants to find all Windows 2012 servers that need to be upgraded. They select "Windows Server 2012" from the 'OS Version' filter.<br>← 4. The system dynamically updates the list to show only servers running Windows Server 2012.<br>→ 5. End User further refines the list by selecting "Accounting" from the 'Department' filter.<br>← 6. The system again updates the list, now showing only Windows Server 2012 machines in the Accounting department. |
+| **Flow of Events for Extensions (Alternate Scenarios):** | → 3a. The End User applies a combination of filters for which there are no matching results (e.g., an OS version that is not in use).<br>← 3b. The system displays a clear message within the results area, such as "No servers found matching your criteria." The applied filters remain visible for the user to modify.<br><br>← 2a. System experiences a data retrieval error: When the user first navigates to the view, the system is unable to connect to the database to fetch the asset list.<br>← 2b. The system displays a prominent error message, "Could not load server data. Please refresh the page or contact your administrator if the problem persists." |
+
+<a id="UC-4"></a>
+## UC-04
+| **Use Case UC-04** | View Infrastructure Health Dashboard |
 |---|---|
 | **Related requirements:** | - [Feature 6](https://github.com/MadisJu/UT_CMDB/wiki/Functional-requirements#FR-6): As the IT Infrastructure Manager, I want a consolidated dashboard that lists hardware details, OS, software, and purchase dates so that I can plan renewals.<br>- [Feature 4](https://github.com/MadisJu/UT_CMDB/wiki/Functional-requirements#FR-4): As an end user, I want to generate lifecycle reports (e.g., end-of-support dates) so I can plan migrations and renewals.<br>- [Feature 4](https://github.com/MadisJu/UT_CMDB/wiki/Functional-requirements#FR-4): As an IT administrator, I want Jira to create automated dashboards showing hardware and software status so that I can monitor overall health. |
 | **Initiating actor:** | IT Infrastructure Manager |
@@ -38,9 +50,9 @@
 | **Flow of events for Main Success Scenario:** | → 1. The IT Infrastructure Manager navigates to the main "IT Infrastructure Dashboard" in Jira.<br>← 2. The system displays a dashboard with several widgets (gadgets):<br>    - A summary table of all servers.<br>    - A chart showing server distribution by OS version.<br>→ 3. The manager notices on a chart that several critical servers are running an OS nearing its end-of-support date.<br>→ 4. The manager clicks on that segment of the chart (e.g., "Windows Server 2012").<br>← 5. The system navigates to a pre-filtered list in Asset Manager, showing only the servers running that specific OS.<br>→ 6. The manager exports this list to CSV to create a migration plan. |
 | **Flow of Events for Extensions (Alternate Scenarios):** | ← 2. Dashboard widget fails to load: One of the dashboard widgets displays an error, "Error loading gadget," due to a temporary Jira issue or misconfiguration.<br><br>→ 4a. User applies a complex filter with no results: The manager uses the dashboard's interactive filters to search for servers in the Accounting department with a specific, rare piece of software.<br>← 4b. The dashboard updates to show "No results found" for that specific query, allowing the manager to adjust the filter criteria. |
 
-<a id="UC-4"></a>
-## UC-04
-| **Use Case UC-04** | Manage Asset Schema |
+<a id="UC-5"></a>
+## UC-05
+| **Use Case UC-05** | Manage Asset Schema |
 |---|---|
 | **Related requirements:** | - [Feature 3](https://github.com/MadisJu/UT_CMDB/wiki/Functional-requirements#FR-3): As an IT administrator, I want to add new fields to asset records in Jira Asset Manager so that I can store additional information when needed. |
 | **Initiating actor:** | IT administrator |
