@@ -1,3 +1,4 @@
+```
 # Environment Configuration
 ENV=development
 
@@ -38,3 +39,4 @@ ENABLE_ANSIBLE_DISCOVERY=true
 CMDB_HOST=0.0.0.0
 CMDB_USER= USER
 CMDB_INTERVAL_SECONDS=3600
+```
