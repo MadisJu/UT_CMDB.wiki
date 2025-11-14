@@ -1,4 +1,4 @@
-#Example .env file placed in the /src/core/configs folder
+# Example .env file placed in the /src/core/configs folder
 ```
 # Environment Configuration
 ENV=development
@@ -42,7 +42,7 @@ CMDB_USER= root
 CMDB_INTERVAL_SECONDS=3600
 ```
 
-#Example of the jira_field_map.json file these will be generated automatically
+# Example of the jira_field_map.json file these will be generated automatically
 ```
 {
 
