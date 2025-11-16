@@ -83,7 +83,7 @@
 
 **4. Agenda:**
 
-- We managed to get writing the data to Jira work. Showed the demo to our client about the whole progress, from getting data to creating a new asset in Jira and writing it there. Informed our client about the demo day.
+- We found a solution to our problem about writing the data to Jira. Showed the demo to our client about the whole progress, from getting the data to creating a new asset in Jira and writing it there. Informed our client about the demo day.
 
 
 
