@@ -36,7 +36,7 @@
 
 | **Use Case UC-03** | **Trigger Immediate Data Sync** |
 |---|---|
-| **Related requirements:** | - FR-1: As an IT Administrator, I want to manually force a synchronization so that I do not need to wait for the automatic schedule.<br>- FR-3: As an IT Administrator, I want gathered data automatically populated into the Asset Manager so I can use native asset tracking features. |
+| **Related requirements:** | - [Feature 1](https://github.com/MadisJu/UT_CMDB/wiki/Functional-requirements#FR-1): As an IT Administrator, I want to manually force a synchronization so that I do not need to wait for the automatic schedule.<br>- [Feature 3](https://github.com/MadisJu/UT_CMDB/wiki/Functional-requirements#FR-3): As an IT Administrator, I want gathered data automatically populated into the Asset Manager so I can use native asset tracking features. |
 | **Initiating actor:** | IT Administrator |
 | **Actor’s goal:** | To immediately execute the full data discovery and synchronization pipeline without waiting for the next scheduled run. |
 | **Participating actors:** | External Asset Management System (e.g., Jira Asset Manager API) |
@@ -53,7 +53,7 @@
 
 | **Use Case UC-04** | **Monitor Synchronization Health** |
 |---|---|
-| **Related requirements:** | - FR-1: As an IT Administrator, I want to ensure data is synchronized correctly and identify issues quickly.<br>- FR-3: As an IT Administrator, I want to know when the synchronization failed so that I can take corrective action. |
+| **Related requirements:** | - [Feature 1](https://github.com/MadisJu/UT_CMDB/wiki/Functional-requirements#FR-1): As an IT Administrator, I want to ensure data is synchronized correctly and identify issues quickly.<br>- FR-3: As an IT Administrator, I want to know when the synchronization failed so that I can take corrective action. |
 | **Initiating actor:** | IT Administrator |
 | **Actor’s goal:** | To view the history, status, and results of past synchronization jobs in order to diagnose failures and verify correct system operation. |
 | **Participating actors:** | System Scheduler (provides job timestamps) |
@@ -69,7 +69,7 @@
 
 | **Use Case UC-05** | **Add Discovery Target** |
 |---|---|
-| **Related requirements:** | - FR-1: As an IT Administrator, I want the system to discover server information so that assets remain accurate.<br>- FR-3: As an IT Administrator, I want new servers to be included in future synchronization runs without manual intervention outside the system. |
+| **Related requirements:** | - [Feature 1](https://github.com/MadisJu/UT_CMDB/wiki/Functional-requirements#FR-1): As an IT Administrator, I want the system to discover server information so that assets remain accurate.<br>- FR-3: As an IT Administrator, I want new servers to be included in future synchronization runs without manual intervention outside the system. |
 | **Initiating actor:** | IT Administrator |
 | **Actor’s goal:** | To add a new server or host (e.g., IP address, hostname, or FQDN) to the list of machines the system will scan during discovery. |
 | **Participating actors:** | None |
@@ -86,7 +86,7 @@
 
 | **Use Case UC-06** | **Configure Attribute Mapping** |
 |---|---|
-| **Related requirements:** | - FR-3: As an IT Administrator, I want gathered data automatically populated into the correct fields in the Asset Manager so that assets stay consistent and usable. |
+| **Related requirements:** | - [Feature 3](https://github.com/MadisJu/UT_CMDB/wiki/Functional-requirements#FR-3): As an IT Administrator, I want gathered data automatically populated into the correct fields in the Asset Manager so that assets stay consistent and usable. |
 | **Initiating actor:** | IT Administrator |
 | **Actor’s goal:** | To define or update the mapping between internal CMDB field names (e.g., `cpu_count`, `os_version`) and the corresponding attribute IDs in the Asset Management system (e.g., 123, 456). |
 | **Participating actors:** | None |
