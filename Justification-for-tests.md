@@ -34,7 +34,7 @@ A screenshot (included in the documentation) shows that:
 - And the system has access to the required credentials,
 - **All unit tests pass successfully.**
 
-![alt](url)
+![Passing of the test](https://github.com/MadisJu/UT_CMDB/blob/prod/docs/screenshots/Screenshot%202025-11-16%20at%2022.23.27.png)
 
 Thus, the implementation is fully functional when running in its intended environment.
 
