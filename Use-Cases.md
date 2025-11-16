@@ -19,7 +19,7 @@
 
 | **Use Case UC-02** | **Configure Synchronization Interval** |
 |---|---|
-| **Related requirements:** | - FR-1: As an IT administrator, I want the system to schedule regular updates so that data is never outdated. |
+| **Related requirements:** | - [Feature 1](https://github.com/MadisJu/UT_CMDB/wiki/Functional-requirements#FR-1): As an IT administrator, I want the system to schedule regular updates so that data is never outdated. |
 | **Initiating actor:** | IT Administrator |
 | **Actor’s goal:** | To adjust how frequently the automated data synchronization job runs (e.g., every hour, every 12 hours, daily). |
 | **Participating actors:** | System Scheduler |
