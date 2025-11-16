@@ -3,7 +3,7 @@
 
 | **Use Case UC-01** | **Perform Automated Data Synchronization (Scheduled)** |
 |---|---|
-| **Related requirements:** | - FR-1: As an IT administrator, I want the system to schedule regular updates (for example nightly sync) so that data is never outdated.<br>- FR-3: As an IT administrator, I want gathered data automatically populated into Jira Asset Manager objects so I can use Jira's native asset tracking features.<br>- FR-3: As an IT administrator, I want Jira Asset Manager to keep records synchronized with new data so that I never see outdated information. |
+| **Related requirements:** | - [Feature 1](https://github.com/MadisJu/UT_CMDB/wiki/Functional-requirements#FR-1): As an IT administrator, I want the system to schedule regular updates (for example nightly sync) so that data is never outdated.<br>- [Feature 3](https://github.com/MadisJu/UT_CMDB/wiki/Functional-requirements#FR-3): As an IT administrator, I want gathered data automatically populated into Jira Asset Manager objects so I can use Jira's native asset tracking features.<br>- [Feature 3](https://github.com/MadisJu/UT_CMDB/wiki/Functional-requirements#FR-3): As an IT administrator, I want Jira Asset Manager to keep records synchronized with new data so that I never see outdated information. |
 | **Initiating actor:** | System Scheduler |
 | **Actor's goal:** | To automatically discover server information and update or create corresponding assets in the Asset Management repository at a configured interval (e.g., every 24 hours). |
 | **Participating actors:** | External Asset Management System (e.g., Jira Asset Manager API) |
