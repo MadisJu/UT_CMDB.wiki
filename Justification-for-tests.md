@@ -40,31 +40,32 @@ Thus, the implementation is fully functional when running in its intended enviro
 
 ---
 
-## End-to-End (E2E) Testing
+## End-to-End Testing (Manual Integration Testing)
 
-In addition to isolated unit tests, we performed **end-to-end testing** that combines:
+Although the project does not include a fully automated E2E test suite, the system was validated end-to-end during development by running the complete workflow:
 
-1. Discovery logic  
-2. Normalization logic  
-3. Mapping logic  
-4. Synchronization pipeline  
-5. API interaction with Jira Asset Manager  
-6. Logging and history tracking  
+1. **Scheduler trigger** (manual or scheduled)  
+2. **Discovery phase** (Ansible or discovery logic)  
+3. **Normalization and mapping**  
+4. **Attribute mapping into Jira Asset Manager**  
+5. **Create/Update operations through Jira API**  
+6. **Job history and logging verification**
 
-These tests validate the **complete system workflow**, ensuring that:
+These manual E2E checks ensure that:
 
-- Data is collected from discovery sources,
-- Normalized correctly,
-- Mapped to the appropriate asset attributes,
-- Sent to Jira Asset Manager,
-- And logged with proper status and timestamps.
+- Individual components work together correctly  
+- The scheduler triggers the sync job  
+- The JiraClient performs the expected API operations  
+- Data flow from discovery → normalization → Jira API works as intended  
+- The job completion is accurately logged and visible in the sync history
 
-The E2E tests demonstrate that the entire pipeline works as expected when all components interact together — even when some individual unit tests cannot be executed on GitHub due to missing `.env` configuration.
+Thus, while unit tests confirm the correctness of isolated components, **manual E2E testing validates the behavior of the entire system as a unified workflow**.
 
 ---
 
 ## Conclusion
 
-- Unit tests that rely on sensitive configuration **cannot run on GitHub due to the absence of the `.env` file**, which we intentionally keep out of version control.
-- These tests **do pass locally**, as shown in the provided screenshot.
-- Comprehensive **end-to-end testing** confirms that the system functions correctly as a whole.
+- Unit tests pass locally when the `.env` file is present.
+- GitHub cannot run all tests due to intentionally omitted credentials.
+- External services are properly mocked in integration tests.
+- Full system functionality has been validated through manual end-to-end testing, combining scheduler, discovery logic, normalization, mapping, and Jira API operations.
