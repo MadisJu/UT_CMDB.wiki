@@ -1,0 +1,2 @@
+After the course is completed, the CMDB integration system will be in a production-ready state. The solution allows customers to automatically gather configuration and inventory data from their Linux, Windows, and SPARC environments.
+The platform supports automated discovery, scheduled data collection, and dynamic mapping to Jira object schemas.
