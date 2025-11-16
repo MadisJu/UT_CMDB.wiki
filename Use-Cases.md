@@ -66,7 +66,24 @@
 
 <a id="UC-5"></a>
 ## UC-05
-| **Use Case UC-05** | Manage Asset Schema |
+
+| **Use Case UC-05** | **Add Discovery Target** |
+|---|---|
+| **Related requirements:** | - FR-1: As an IT Administrator, I want the system to discover server information so that assets remain accurate.<br>- FR-3: As an IT Administrator, I want new servers to be included in future synchronization runs without manual intervention outside the system. |
+| **Initiating actor:** | IT Administrator |
+| **Actor’s goal:** | To add a new server or host (e.g., IP address, hostname, or FQDN) to the list of machines the system will scan during discovery. |
+| **Participating actors:** | None |
+| **Preconditions:** | - IT Administrator has permission to manage discovery targets (via API, configuration file, or future admin dashboard).<br>- The CMDB backend service is running.<br>- The system has a structure for storing the configured list of discovery targets. |
+| **Postconditions:** | **On Success:**<br>- The new discovery target is stored in the system’s configuration.<br>- The target will be included in the next scheduled or manual synchronization run.<br>- The system logs the addition.<br><br>**On Failure:**<br>- The discovery target list remains unchanged. |
+| **Trigger:** | Administrator decides to expand the set of servers included in discovery. |
+| **Main Success Scenario:** | → 1. The IT Administrator requests access to the discovery target configuration (e.g., edits configuration OR uses a future UI/API endpoint).<br>← 2. The System displays or returns the current list of configured discovery targets.<br>→ 3. The Administrator provides the details of the new discovery target (e.g., hostname/IP, optional metadata like department tag).<br>← 4. The System validates the input (format, uniqueness, required fields).<br>→ 5. The Administrator confirms the addition.<br>← 6. The System saves the new target in persistent configuration storage.<br>← 7. The System updates internal caches/buffers so that the new target will be included in the next discovery cycle.<br>← 8. The System logs the addition and returns a confirmation message. |
+| **Extensions (Alternate / Failure Scenarios):** | **E1 – Duplicate target**<br>→ 3a. The Administrator attempts to add a hostname/IP that already exists in the configuration.<br>← 3b. The System rejects the request and returns a descriptive message (e.g., “Target already configured”).<br><br>**E2 – Invalid format**<br>→ 3c. The Administrator provides invalid input (e.g., malformed IP address, unsupported hostname format).<br>← 3d. The System rejects the input and prompts the Administrator to correct it.<br><br>**E3 – Missing required information**<br>→ 3e. The Administrator omits essential fields (e.g., hostname or IP).<br>← 3f. The System highlights the missing fields and does not save the target.<br><br>**E4 – Storage update failure**<br>→ 6a. The system cannot write the new target due to configuration file permission issues or internal errors.<br>← 6b. The System reports the failure and retains the previous target list unchanged.<br><br>**E5 – Department or metadata mapping unavailable**<br>→ 3g. The Administrator assigns a department or tag that does not exist in the system’s reference list.<br>← 3h. The System rejects or warns the user, depending on configuration. |
+| **Special Requirements / Business Rules:** | - **SR-01 (Unique Target Requirement):** Each discovery target must be uniquely identifiable (no duplicate IPs/hostnames).<br>- **SR-02 (Validation Rules):** The system must validate hostname/IP formats according to standard network rules.<br>- **SR-03 (Persistence):** Added targets must survive service restarts.<br>- **SR-04 (Immediate Availability):** Newly added targets must be included in the next manual or scheduled synchronization without requiring a system restart (if technically feasible).<br>- **SR-05 (Audit Logging):** Additions must be logged with timestamp, administrator identity, and target details.<br>- **SR-06 (Optional Metadata Mapping):** If departments or business units are associated at target level, the system must validate mappings during target creation. |
+
+
+<a id="UC-10"></a>
+## UC-10
+| **Use Case UC-10** | Manage Asset Schema |
 |---|---|
 | **Related requirements:** | - [Feature 3](https://github.com/MadisJu/UT_CMDB/wiki/Functional-requirements#FR-3): As an IT administrator, I want to add new fields to asset records in Jira Asset Manager so that I can store additional information when needed. |
 | **Initiating actor:** | IT administrator |
