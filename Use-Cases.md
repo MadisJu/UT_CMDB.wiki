@@ -53,7 +53,7 @@
 
 | **Use Case UC-04** | **Monitor Synchronization Health** |
 |---|---|
-| **Related requirements:** | - [Feature 1](https://github.com/MadisJu/UT_CMDB/wiki/Functional-requirements#FR-1): As an IT Administrator, I want to ensure data is synchronized correctly and identify issues quickly.<br>- FR-3: As an IT Administrator, I want to know when the synchronization failed so that I can take corrective action. |
+| **Related requirements:** | - [Feature 1](https://github.com/MadisJu/UT_CMDB/wiki/Functional-requirements#FR-1): As an IT Administrator, I want to ensure data is synchronized correctly and identify issues quickly.<br>- [Feature 3](https://github.com/MadisJu/UT_CMDB/wiki/Functional-requirements#FR-3): As an IT Administrator, I want to know when the synchronization failed so that I can take corrective action. |
 | **Initiating actor:** | IT Administrator |
 | **Actor’s goal:** | To view the history, status, and results of past synchronization jobs in order to diagnose failures and verify correct system operation. |
 | **Participating actors:** | System Scheduler (provides job timestamps) |
@@ -69,7 +69,7 @@
 
 | **Use Case UC-05** | **Add Discovery Target** |
 |---|---|
-| **Related requirements:** | - [Feature 1](https://github.com/MadisJu/UT_CMDB/wiki/Functional-requirements#FR-1): As an IT Administrator, I want the system to discover server information so that assets remain accurate.<br>- FR-3: As an IT Administrator, I want new servers to be included in future synchronization runs without manual intervention outside the system. |
+| **Related requirements:** | - [Feature 1](https://github.com/MadisJu/UT_CMDB/wiki/Functional-requirements#FR-1): As an IT Administrator, I want the system to discover server information so that assets remain accurate.<br>- [Feature 3](https://github.com/MadisJu/UT_CMDB/wiki/Functional-requirements#FR-3): As an IT Administrator, I want new servers to be included in future synchronization runs without manual intervention outside the system. |
 | **Initiating actor:** | IT Administrator |
 | **Actor’s goal:** | To add a new server or host (e.g., IP address, hostname, or FQDN) to the list of machines the system will scan during discovery. |
 | **Participating actors:** | None |
