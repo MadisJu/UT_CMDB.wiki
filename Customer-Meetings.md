@@ -56,3 +56,45 @@
 **4. Agenda:**
 
 - We showed inital worker, scheduler and API integration to the client and he was happy with our progress.
+
+
+
+## Fifth Customer Meeting
+
+**1. Date:** 20.10.2025
+
+**2. Attendees:** Madis-Julius Tamberg (Project Team), Kristjan Orrin (Project Team), Oskar Männik (Project Team), Philip Paškov (Project team) and client.
+
+**3. Duration:** 30 minutes
+
+**4. Agenda:**
+
+- We addressed issues with posting data to Jira, since our API endpoints weren't working for writing data to Jira but were working for reading data.
+
+
+
+## Sixth Customer Meeting
+
+**1. Date:** 27.10.2025
+
+**2. Attendees:** Madis-Julius Tamberg (Project Team), Kristjan Orrin (Project Team), Oskar Männik (Project Team), Philip Paškov (Project team) and client.
+
+**3. Duration:** 30 minutes
+
+**4. Agenda:**
+
+- We managed to get writing the data to Jira work. Showed the demo to our client about the whole progress, from getting data to creating a new asset in Jira and writing it there. Informed our client about the demo day.
+
+
+
+## Seventh Customer Meeting
+
+**1. Date:** 10.11.2025
+
+**2. Attendees:** Madis-Julius Tamberg (Project Team), Kristjan Orrin (Project Team), Oskar Männik (Project Team), Philip Paškov (Project team) and client.
+
+**3. Duration:** 30 minutes
+
+**4. Agenda:**
+
+- Agreed about testing our solution in the client servers and would prepare our solution for it.
