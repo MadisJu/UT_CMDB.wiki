@@ -40,32 +40,11 @@ Thus, the implementation is fully functional when running in its intended enviro
 
 ---
 
-## End-to-End Testing (Manual Integration Testing)
+## End-to-End Testing
 
-Although the project does not include a fully automated E2E test suite, the system was validated end-to-end during development by running the complete workflow:
+Although the project does not include a fully automated end-to-end test suite, the existing unit tests contribute directly to validating the overall workflow. The scheduler tests and JiraClient tests cover key parts of the synchronization pipeline, and together they serve as partial E2E verification when combined with manual testing performed during development.
 
-1. **Scheduler trigger** (manual or scheduled)  
-2. **Discovery phase** (Ansible or discovery logic)  
-3. **Normalization and mapping**  
-4. **Attribute mapping into Jira Asset Manager**  
-5. **Create/Update operations through Jira API**  
-6. **Job history and logging verification**
+Because the `.env` file cannot be included in GitHub for security reasons, some tests that depend on environment variables cannot run in CI. However, when executed locally with the proper configuration, these tests pass successfully and confirm the correct behavior of the system.
 
-These manual E2E checks ensure that:
+In summary, the combination of automated tests and manual execution ensures that the full workflow has been tested end-to-end in the development environment.
 
-- Individual components work together correctly  
-- The scheduler triggers the sync job  
-- The JiraClient performs the expected API operations  
-- Data flow from discovery → normalization → Jira API works as intended  
-- The job completion is accurately logged and visible in the sync history
-
-Thus, while unit tests confirm the correctness of isolated components, **manual E2E testing validates the behavior of the entire system as a unified workflow**.
-
----
-
-## Conclusion
-
-- Unit tests pass locally when the `.env` file is present.
-- GitHub cannot run all tests due to intentionally omitted credentials.
-- External services are properly mocked in integration tests.
-- Full system functionality has been validated through manual end-to-end testing, combining scheduler, discovery logic, normalization, mapping, and Jira API operations.
