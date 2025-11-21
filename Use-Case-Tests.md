@@ -1,4 +1,4 @@
-## This table covers the Main Success Scenarios and Key Exceptions for all defined Use Cases.
+## This table covers the Main Success Scenarios for all defined Use Cases.
 
 | Test Case ID | Use Case | Description | Steps to Reproduce | Expected Result | Status |
 | :--- | :--- | :--- | :--- | :--- | :--- |
