@@ -45,3 +45,70 @@
 * **Location:** `CatService.create_from_payload`
 * **Issue:** An image is uploaded to MinIO *before* the database transaction is successfully committed.
 * **Impact:** **Storage Waste.** If the database insert fails (e.g., due to a duplicate name constraint), the file remains in MinIO storage forever with no database record pointing to it.
+
+
+# QA & Acceptance Testing Report
+
+## Installation Test
+* **Status:** Passed
+* **Notes:** No issues encountered setting up the project locally. The steps in `readme.md` were accurate and easy to follow.
+
+---
+
+## Functional Acceptance Tests (Browser)
+
+### FR-5: Delete/Archive Outdated Profiles
+* **Status:** Usability Issue / Functional Gap
+* **Issue:**
+    * **UI Confusion:** The delete/archive action appears to be a button with a box icon, but it lacks a label. It is unclear if this action deletes or archives the record.
+    * **Missing Functionality:** The requirement specifies a choice to **Delete OR Archive**, but only one button exists.
+* **Suggestion:**
+    * Add tooltips (hover text) labeled "Delete" or "Archive".
+    * Implement distinct buttons or a dropdown to separate the Archive action from the Delete action.
+
+### FR-6: Upload External Files (General)
+* **Status:** Failed
+* **Issue:** File upload is only possible within the "Medical Info" (*Terviseinfo*) section.
+* **Gap:** Users cannot upload non-medical documents (general PDFs, Word docs) as required by the user story.
+
+### FR-15: Delete Calendar Events
+* **Status:** Not Implemented
+* **Issue:** Functionality to delete irrelevant calendar events is missing entirely.
+
+### FR-17: Search Cats by Text Fields
+* **Status:** Partial Implementation
+* **Issue:**
+    * **Missing Fields:** Cannot search specifically by Age or Sex.
+    * **Confusing Label:** The label "KK alates" is ambiguous; it is unclear if this refers to Age or another metric.
+
+### FR-20: View Cat Images
+* **Status:** Bug
+* **Issue:** Clicking on a cat's thumbnail does not open the image gallery. Instead, it incorrectly opens the "Add Volunteer" (*Lisa vabatahtlik*) modal window.
+
+### FR-22: Add New Rescuer
+* **Status:** Bug / UX Issue
+* **Issue:** **Misleading Error Message.**
+    * When creating a rescuer with an invalid phone number length, the system returns an "Email is already in use" error.
+    * The tester verified the email was unique; the error only resolved when the phone number was changed to 8 digits.
+* **Fix:** Validation logic must return specific error messages for specific fields (e.g., "Phone number must be at least X digits").
+
+---
+
+## Missing Features (Should/Could Haves)
+The following requirements were not found in the current build:
+
+* **FR-25 (Filter by Foster Home):** Filter column missing.
+* **FR-27 (Overdue Tasks Dashboard):** Dashboard not implemented.
+* **FR-29 (Expense Overview):** Financial overview not implemented.
+* **FR-30 (CSV Import):** Import functionality not implemented.
+
+---
+
+## Logic & Workflow Suggestions
+
+### Rescuer Role Downgrade (Edge Case)
+* **Scenario:** A rescuer with the role **"Haldur"** (Manager) is assigned as the manager of a cat. Later, their role is changed to **"Vabatahtlik"** (Volunteer).
+* **Issue:** The rescuer remains the assigned manager of the active cat, despite "Vabatahtlik" users not having management permissions.
+* **Suggestion:**
+    * Implement a check when downgrading roles.
+    * Highlight active cats where the assigned manager has lost "Haldur" status so admins can reassign them.
