@@ -1,103 +1,76 @@
-# Code Review Report
+# Code review
 
-##Security Vulnerabilities
+## Security Vulnerabilities
 
-### 1. Hardcoded Secrets in Source Code
-* **Location:** `backend/app/services/user_service.py`
-* **Issue:** The `SECRET_KEY` used for signing JWT tokens is hardcoded as `"randomkey"`.
-* **Impact:** **Critical.** Anyone with access to the source code can forge authentication tokens, impersonate any user, and take over accounts.
-
-
-### 2. Credentials in Database Connection String
+### 1. Credentials in Database Connection String
 * **Location:** `backend/app/db/session.py`
 * **Issue:** The connection string contains hardcoded credentials (`user:password`).
-* **Impact:** **High.** If the repository is shared or leaked, attackers gain direct access to the database.
+* **Impact:** If the repository is shared or leaked, attackers gain direct access to the database.
 
-### 3. Weak Default Admin Password
+### 2. Weak Default Admin Password
 * **Location:** `backend/app/services/auth_service.py` (Function: `bootstrap_admin`)
 * **Issue:** The default admin is created with the password `"admin12345"`.
-* **Impact:** **High.** If the default password is not immediately changed after deployment, the admin account is easily compromised.
+* **Impact:** If the default password is not immediately changed after deployment, the admin account is easily compromised.
 
 ---
 
 ## Design Issues & Antipatterns
 
-### 1. Blocking Operations in Async Routes
-* **Locations:**
-    * `backend/app/services/email_service.py` (Uses `smtplib`)
-    * `backend/app/services/file_utils.py` (Uses synchronous Minio client and `sha256_file`)
-* **Issue:** The application runs on FastAPI (asynchronous), but these services use blocking I/O libraries.
-* **Impact:** **Performance.** These operations block the main event loop. For example, if an email takes 2 seconds to send, the server creates a bottleneck where it cannot respond to *any* other requests during that window.
-
-### 2. Redundant Data Model (Normalization)
+### 1. Redundant Data Model
 * **Location:** `backend/app/models/cat.py` vs `FosterHome` entity.
 * **Issue:** The `Cat` model duplicates foster home details (`foster_home_name`, `phone`, etc.) directly on the table rather than referencing the `FosterHome` entity.
 * **Impact:** **Data Integrity.** If a foster home changes their phone number, the update must be applied to every single Cat record associated with them. Failure to do so leads to data inconsistency.
 
-### 3. Improper Error Handling (Swallowing Exceptions)
+### 2. Improper Error Handling
 * **Locations:**
     * `backend/app/main.py` (Email sending)
-    * `backend/app/services/user_service.py` (Creation/Updates)
-* **Issue:** Errors are caught using `except Exception: pass`.
-* **Impact:** **Maintainability/UX.** Critical failures occur silently. Users may assume an action succeeded (e.g., "Email Sent") when it actually failed, and developers have no logs to debug the issue, although it prints in the terminal EMAIL ERROR.
+* **Issue:** Errors are caught using printing in terminal.
+* **Impact:** **Maintainability/UX.** Critical failures occur silently. Developers have no logs to debug the issue, although it prints in the terminal EMAIL ERROR.
 
-### 4. Orphaned Files / Lack of Atomic Transactions
-* **Location:** `CatService.create_from_payload`
-* **Issue:** An image is uploaded to MinIO *before* the database transaction is successfully committed.
-* **Impact:** **Storage Waste.** If the database insert fails (e.g., due to a duplicate name constraint), the file remains in MinIO storage forever with no database record pointing to it.
+--- 
 
+# Installation test
 
-# QA & Acceptance Testing Report
-
-## Installation Test
-* **Status:** Passed
-* **Notes:** No issues encountered setting up the project locally. The steps in `readme.md` were accurate and easy to follow.
+We didn’t encounter any problems in setting up the project and getting it running in our local environment. We followed the steps that were provided in their readme.md file, which were explained well enough.
 
 ---
 
-## Functional Acceptance Tests (performed in Chrome browser)
+# Acceptance test
 
-### FR-5: Delete/Archive Outdated Profiles
-* **Status:** Usability Issue / Functional Gap
-* **Issue:**
-    * **UI Confusion:** The delete/archive action appears to be a button with a box icon, but it lacks a label. It is unclear if this action deletes or archives the record.
-    * **Missing Functionality:** The requirement specifies a choice to **Delete OR Archive**, but only one button exists.
-* **Suggestion:**
-    * Add tooltips (hover text) labeled "Delete" or "Archive".
-    * Implement distinct buttons or a dropdown to separate the Archive action from the Delete action.
+These tests are conducted in the Chrome browser.
+
+### FR-5. [Any manager] As a manager, I want to delete or archive outdated cat profiles, so that the database stays clean. 
+I didn’t exactly find the delete/archive button, so I am guessing it is the button with the box icon. It worked but for a new user this button is confusing, since there is no label, what button it is. I would suggest adding a little label “delete” or “archive” while hovering over the button. And the FR-5 says that I have a chance to either archive or delete, but I found only that button, where is the other button for either archiving or deleting, depending which the button below is.
+
+Picture from cat list view:
 <img width="181" height="126" alt="Screenshot 2025-11-29 at 18 27 31" src="https://github.com/user-attachments/assets/ffc2e865-7e62-4b0e-9041-038ad2a72a55" />
 
 
-### FR-6: Upload External Files (General)
-* **Status:** Failed
-* **Issue:** File upload is only possible within the "Medical Info" (*Terviseinfo*) section.
-* **Gap:** Users cannot upload non-medical documents (general PDFs, Word docs) as required by the user story.
+### FR-6: [Any manager] As a manager, I want to upload external files (photos, PDFs, Word docs), so that each cat's record includes all relevant documents.
 
-### FR-15: Delete Calendar Events
-* **Status:** Not Implemented
-* **Issue:** Functionality to delete irrelevant calendar events is missing entirely.
+I found only one way to upload a PDF file and it was through cat’s medical info (terviseinfo), but what if the file is not specifically related to medical info, as the FR-6 says? Otherwise uploading a PDF file through medical info worked but I don’t see a solution to FR-6.
 
-### FR-17: Search Cats by Text Fields
-* **Status:** Partial Implementation
-* **Issue:**
-    * **Missing Fields:** Cannot search specifically by Age or Sex.
-    * **Confusing Label:** The label "KK alates" is ambiguous; it is unclear if this refers to Age or another metric.
+
+### FR-15. [Any manager]As a manager, I want to delete added calendar events if they are no longer relevant, so that my schedule stays current.
+
+This solution is not implemented.
+
+### FR-17. [Any manager] As a manager, I want to search cats by text fields (name, age, sex, origin), so that I can find a cat quickly. 
+Otherwise working but can’t find age and sex text fields to search from. Or by “age” do you mean “KK alates”, since this is not exactly the age?
 
 <img width="1367" height="359" alt="Screenshot 2025-11-29 at 18 28 22" src="https://github.com/user-attachments/assets/d51a5193-465d-4f21-9f95-ad298f7ed3d5" />
 
 
-### FR-20: View Cat Images
-* **Status:** Bug
-* **Issue:** Clicking on a cat's thumbnail does not open the image gallery. Instead, it incorrectly opens the "Add Volunteer" (*Lisa vabatahtlik*) modal window.
+### FR-20. [Malle] As a social media manager, I want to see cat profiles and images, so that I can use them in campaigns.
+I can add images to cats, but can’t view them, this “Lisa vabatahlik” window opens when I click on cat’s image:
 <img width="1375" height="692" alt="Screenshot 2025-11-29 at 18 28 54" src="https://github.com/user-attachments/assets/910d6613-bf63-444f-9ab5-dc319fc1e5d0" />
 
 
-### FR-22: Add New Rescuer
-* **Status:** Bug / UX Issue
-* **Issue:** **Misleading Error Message.**
-    * When creating a rescuer with an invalid phone number length, the system returns an "Email is already in use" error.
-    * The tester verified the email was unique; the error only resolved when the phone number was changed to 8 digits.
-* **Fix:** Validation logic must return specific error messages for specific fields (e.g., "Phone number must be at least X digits").
+### FR-22. [Any manager] As a senior manager, I want to add new rescuers with their contact information and assign them roles, so that new volunteers can be onboarded into the system easily. 
+Showing wrong error message.
+At first I wasn’t able to create a new rescuer, kept getting the “email is already in use” error, tested all kinds of weird emails that likely are not in use and still got that error (picture below). 
+Then I kept the email and changed my phone number to eight digits and then I was able to create a new rescuer.
+
 
 <img width="1381" height="487" alt="Screenshot 2025-11-29 at 18 29 51" src="https://github.com/user-attachments/assets/f38b19bc-4702-4dd6-a3cd-79166e94ee3a" />
 
@@ -107,18 +80,13 @@
 ## Missing Features (Should/Could Haves)
 The following requirements were not found in the current build:
 
-* **FR-25 (Filter by Foster Home):** Filter column missing.
-* **FR-27 (Overdue Tasks Dashboard):** Dashboard not implemented.
-* **FR-29 (Expense Overview):** Financial overview not implemented.
-* **FR-30 (CSV Import):** Import functionality not implemented.
+* **FR-25.:** Not implemented yet, can’t find the foster home column to filter from.
+* **FR-27:** Not implemented yet, couldn’t find it.
+* **FR-29:** Not implemented yet, couldn’t find it.
+* **FR-30:** Not implemented yet, couldn’t find it.
 
 ---
 
-## Logic & Workflow Suggestions
+## Other suggestions
 
-### Rescuer Role Downgrade (Edge Case)
-* **Scenario:** A rescuer with the role **"Haldur"** (Manager) is assigned as the manager of a cat. Later, their role is changed to **"Vabatahtlik"** (Volunteer).
-* **Issue:** The rescuer remains the assigned manager of the active cat, despite "Vabatahtlik" users not having management permissions.
-* **Suggestion:**
-    * Implement a check when downgrading roles.
-    * Highlight active cats where the assigned manager has lost "Haldur" status so admins can reassign them.
+I created a rescuer and put him as “haldur” so I could assign him a cat. Later I changed that rescuer to “vabatahltik” but that rescuer still remained as this cat’s manager (active cat). Changing the rescuer from cat’s view or cat list view became tricky, hard to explain, try this yourself to understand it better. Possible solution: all active cats should be highlighted when some rescuer changes status from “haldur” to “vabatahtlik”, so the managers would notice it, since only “haldur” status rescuers can manage cats.
