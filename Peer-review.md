@@ -83,9 +83,14 @@
     * **Missing Fields:** Cannot search specifically by Age or Sex.
     * **Confusing Label:** The label "KK alates" is ambiguous; it is unclear if this refers to Age or another metric.
 
+<img width="1367" height="359" alt="Screenshot 2025-11-29 at 18 28 22" src="https://github.com/user-attachments/assets/d51a5193-465d-4f21-9f95-ad298f7ed3d5" />
+
+
 ### FR-20: View Cat Images
 * **Status:** Bug
 * **Issue:** Clicking on a cat's thumbnail does not open the image gallery. Instead, it incorrectly opens the "Add Volunteer" (*Lisa vabatahtlik*) modal window.
+<img width="1375" height="692" alt="Screenshot 2025-11-29 at 18 28 54" src="https://github.com/user-attachments/assets/910d6613-bf63-444f-9ab5-dc319fc1e5d0" />
+
 
 ### FR-22: Add New Rescuer
 * **Status:** Bug / UX Issue
@@ -93,6 +98,9 @@
     * When creating a rescuer with an invalid phone number length, the system returns an "Email is already in use" error.
     * The tester verified the email was unique; the error only resolved when the phone number was changed to 8 digits.
 * **Fix:** Validation logic must return specific error messages for specific fields (e.g., "Phone number must be at least X digits").
+
+<img width="1381" height="487" alt="Screenshot 2025-11-29 at 18 29 51" src="https://github.com/user-attachments/assets/f38b19bc-4702-4dd6-a3cd-79166e94ee3a" />
+
 
 ---
 
