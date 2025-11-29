@@ -65,6 +65,8 @@
 * **Suggestion:**
     * Add tooltips (hover text) labeled "Delete" or "Archive".
     * Implement distinct buttons or a dropdown to separate the Archive action from the Delete action.
+<img width="181" height="126" alt="Screenshot 2025-11-29 at 18 27 31" src="https://github.com/user-attachments/assets/ffc2e865-7e62-4b0e-9041-038ad2a72a55" />
+
 
 ### FR-6: Upload External Files (General)
 * **Status:** Failed
