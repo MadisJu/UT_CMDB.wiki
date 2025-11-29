@@ -20,7 +20,7 @@
 
 ---
 
-## 🏗️ Design Issues & Antipatterns
+## Design Issues & Antipatterns
 
 ### 1. Blocking Operations in Async Routes
 * **Locations:**
