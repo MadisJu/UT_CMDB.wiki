@@ -39,7 +39,7 @@
     * `backend/app/main.py` (Email sending)
     * `backend/app/services/user_service.py` (Creation/Updates)
 * **Issue:** Errors are caught using `except Exception: pass`.
-* **Impact:** **Maintainability/UX.** Critical failures occur silently. Users may assume an action succeeded (e.g., "Email Sent") when it actually failed, and developers have no logs to debug the issue.
+* **Impact:** **Maintainability/UX.** Critical failures occur silently. Users may assume an action succeeded (e.g., "Email Sent") when it actually failed, and developers have no logs to debug the issue, although it prints in the terminal EMAIL ERROR.
 
 ### 4. Orphaned Files / Lack of Atomic Transactions
 * **Location:** `CatService.create_from_payload`
