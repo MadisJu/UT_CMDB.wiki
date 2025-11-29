@@ -55,7 +55,7 @@
 
 ---
 
-## Functional Acceptance Tests (Browser)
+## Functional Acceptance Tests (performed in Chrome browser)
 
 ### FR-5: Delete/Archive Outdated Profiles
 * **Status:** Usability Issue / Functional Gap
