@@ -1,1 +1,0 @@
-https://docs.google.com/presentation/d/11G3pZqM6y5k9y_qMU9_XLPqBX5VyYNJzcSFMD1JVSQM/edit?slide=id.g39dd34f0499_12_546#slide=id.g39dd34f0499_12_546
