@@ -27,3 +27,16 @@ We verified that all API clients enforce HTTPS/TLS usage.
 
 <img width="389" height="39" alt="Screenshot 2025-12-21 at 21 53 57" src="https://github.com/user-attachments/assets/7d9b9718-96f0-4fce-86e8-376b9096e717" />
 
+
+## 3. Maintainability (Must-Have)
+**Requirement:** "As a developer, I want all integration code and configuration documented and stored in GitHub so future teams have the opportunity to easily maintain and extend the solution."
+
+**Verification Method:** 
+Review of the project repository structure and documentation.
+
+**Results:**
+- **Repository:** All source code is committed to the shared GitHub repository.
+- **Documentation:** `README.md` covers installation; `docs/` folder contains architecture diagrams and API docs.
+- **CI/CD:** GitHub Actions workflows are defined in `.github/workflows` (verified presence).
+- **Evidence:** 
+   -https://github.com/MadisJu/UT_CMDB
