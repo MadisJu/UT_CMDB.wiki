@@ -14,3 +14,17 @@ We measured the execution time of the full synchronization pipeline (`auto_disco
 - **Evidence:** 
 <img width="1483" height="468" alt="Screenshot 2025-12-21 at 21 47 25" src="https://github.com/user-attachments/assets/22473621-d24b-48a7-b98b-4a47ede205a7" />
 
+## 2. Security (Should-Have)
+**Requirement:** "As an IT administrator, I want all data transfers between sources and Jira to use encrypted connections so data is protected in transit."
+
+**Verification Method:** 
+We verified that all API clients enforce HTTPS/TLS usage.
+
+**Results:**
+- **Jira Connection:** The `JiraClient` is configured with `https://api.atlassian.com`. Requests fail if HTTP is attempted.
+- **Ansible WinRM:** Configured to use `https` scheme (port 5986) where available, or encrypted message transport.
+- **Evidence:** 
+  - Source code check `src/core/integrations/jira_client.py`: `self.base_url = f"https://..."`
+
+<img width="389" height="39" alt="Screenshot 2025-12-21 at 21 53 57" src="https://github.com/user-attachments/assets/7d9b9718-96f0-4fce-86e8-376b9096e717" />
+
