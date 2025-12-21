@@ -40,3 +40,16 @@ Review of the project repository structure and documentation.
 - **CI/CD:** GitHub Actions workflows are defined in `.github/actions`.
 - **Evidence:** 
    -https://github.com/MadisJu/UT_CMDB
+
+## 4. Usability (Should-Have)
+**Requirement:** "As an IT staff member, I want the Jira Asset Management interface to follow standard Jira UI conventions so that I can use the system without extra training."
+
+**Verification Method:**
+We utilized the **Peer Review Session** and **Customer Acceptance Test** as our usability study. The external peer review team (Team A27 reviewers) reviewed and a representative from the target user group (customer) installed and operated the system to verify use cases.
+
+**Results:**
+- **Participants:** Peer review team members + Target Group Representative.
+- **Task:** Installation, Configuration, and execution of Use Cases UC-01 to UC-06.
+- **Feedback:** The reviewers explicitly noted: *"The installation process proved to be straightforward and intuitive, and the provided setup instructions were sufficient."*
+- **Outcome:** Users successfully navigated the Jira Assets interface and verified 5/6 use cases without requiring external intervention.
+- **Evidence:** See **Peer Review Feedback** document (Section: Installation Test).
