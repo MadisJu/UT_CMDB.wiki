@@ -37,6 +37,6 @@ Review of the project repository structure and documentation.
 **Results:**
 - **Repository:** All source code is committed to the shared GitHub repository.
 - **Documentation:** `README.md` covers installation;
-- **CI/CD:** GitHub Actions workflows are defined in `.github/workflows` (verified presence).
+- **CI/CD:** GitHub Actions workflows are defined in `.github/actions`.
 - **Evidence:** 
    -https://github.com/MadisJu/UT_CMDB
