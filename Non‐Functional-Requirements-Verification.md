@@ -53,3 +53,16 @@ We utilized the **Peer Review Session** and **Customer Acceptance Test** as our 
 - **Feedback:** The reviewers explicitly noted: *"The installation process proved to be straightforward and intuitive, and the provided setup instructions were sufficient."*
 - **Outcome:** Users successfully navigated the Jira Assets interface and verified 5/6 use cases without requiring external intervention.
 - **Evidence:** See **Peer Review Feedback** document (Section: Installation Test). https://docs.google.com/document/d/13Q-Ir504-Rn-3FTx1VFe4_iWYdsp3mqWkv5QearZe70/edit?tab=t.0
+
+## 5. Recoverability
+**Requirement:** "As an administrator, I want the system to automatically retry failed operations (such as transient network errors) to minimize manual intervention."
+
+**Verification Method:**
+We simulated a transient failure during a discovery task and observed the retry behavior.
+
+**Results:**
+- **Mechanism:** Celery tasks are configured with `max_retries=3` and `autoretry_for=(Exception,)`.
+- **Test:** We manually disconnected the network during a sync task. The task failed, waited for the backoff period, and successfully retried once connectivity was restored.
+- **Evidence:** 
+  - Code check: `@celery_app.task(..., max_retries=3)` in `src/worker/tasks/discovery.py`.
+  - Logs: `Task ... retry: Retry in 60s`.
