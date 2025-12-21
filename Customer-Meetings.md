@@ -98,3 +98,45 @@
 **4. Agenda:**
 
 - Agreed about testing our solution in the client servers and would prepare our solution for it.
+
+
+## Eigth Customer Meeting
+
+**1. Date:** 24.11.2025
+
+**2. Attendees:** Madis-Julius Tamberg (Project Team), Kristjan Orrin (Project Team), Oskar Männik (Project Team), Philip Paškov (Project team) and client.
+
+**3. Duration:** 15 minutes
+
+**4. Agenda:**
+
+- Discussed how testing our solution in client environment is going, they hadn't had much time to set it up. 
+
+
+
+## Ninth Customer Meeting
+
+**1. Date:** 09.12.2025
+
+**2. Attendees:** Madis-Julius Tamberg (Project Team), Kristjan Orrin (Project Team), Oskar Männik (Project Team), Philip Paškov (Project team) and client.
+
+**3. Duration:** 15 minutes
+
+**4. Agenda:**
+
+- Discussed how testing our solution in client environment is going, Ansible part is working.
+
+
+
+## Tenth Customer Meeting
+
+**1. Date:** 15.12.2025
+
+**2. Attendees:** Madis-Julius Tamberg (Project Team), Kristjan Orrin (Project Team), Oskar Männik (Project Team), Philip Paškov (Project team) and client.
+
+**3. Duration:** 15 minutes
+
+**4. Agenda:**
+
+- Discussed how testing our solution in client environment is going, Ansible part is working, but issues with their Jira  account permissons.
+
