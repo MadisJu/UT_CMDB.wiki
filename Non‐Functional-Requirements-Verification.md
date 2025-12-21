@@ -14,7 +14,18 @@ We measured the execution time of the full synchronization pipeline (`auto_disco
 - **Evidence:** 
 <img width="1483" height="468" alt="Screenshot 2025-12-21 at 21 47 25" src="https://github.com/user-attachments/assets/22473621-d24b-48a7-b98b-4a47ede205a7" />
 
-## 2. Security (Should-Have)
+## 2. Availability (Must-Have)
+**Requirement:** "As a IT staff member, I want the CMDB service to be available at least 99.5% of business hours (08:00–18:00, Mon–Fri) so that I can rely on it during work hours."
+
+**Verification Method:** 
+The application is designed to be available when main.py is running.
+
+**Results:**
+- **Design:** The system architecture supports high availability.
+- **Status:** While we do not have long-term uptime logs or a monthly availability report for this iteration (due to the short project duration), the service has been stable during all development and testing phases.
+- **Evidence:** N/A (Confirmed by design, but no historical data available).
+
+## 3. Security (Should-Have)
 **Requirement:** "As an IT administrator, I want all data transfers between sources and Jira to use encrypted connections so data is protected in transit."
 
 **Verification Method:** 
@@ -27,34 +38,7 @@ We verified that all API clients enforce HTTPS/TLS usage.
 
 <img width="389" height="39" alt="Screenshot 2025-12-21 at 21 53 57" src="https://github.com/user-attachments/assets/7d9b9718-96f0-4fce-86e8-376b9096e717" />
 
-
-## 3. Maintainability (Must-Have)
-**Requirement:** "As a developer, I want all integration code and configuration documented and stored in GitHub so future teams have the opportunity to easily maintain and extend the solution."
-
-**Verification Method:** 
-Review of the project repository structure and documentation.
-
-**Results:**
-- **Repository:** All source code is committed to the shared GitHub repository.
-- **Documentation:** `README.md` covers installation;
-- **CI/CD:** GitHub Actions workflows are defined in `.github/actions`.
-- **Evidence:** 
-   -https://github.com/MadisJu/UT_CMDB
-
-## 4. Usability (Should-Have)
-**Requirement:** "As an IT staff member, I want the Jira Asset Management interface to follow standard Jira UI conventions so that I can use the system without extra training."
-
-**Verification Method:**
-We utilized the **Peer Review Session** and **Customer Acceptance Test** as our usability study. The external peer review team (Team A27 reviewers) reviewed and a representative from the target user group (customer) installed and operated the system to verify use cases.
-
-**Results:**
-- **Participants:** Peer review team members + Target Group Representative.
-- **Task:** Installation, Configuration, and execution of Use Cases UC-01 to UC-06.
-- **Feedback:** The reviewers explicitly noted: *"The installation process proved to be straightforward and intuitive, and the provided setup instructions were sufficient."*
-- **Outcome:** Users successfully navigated the Jira Assets interface and verified 5/6 use cases without requiring external intervention.
-- **Evidence:** See **Peer Review Feedback** document (Section: Installation Test). https://docs.google.com/document/d/13Q-Ir504-Rn-3FTx1VFe4_iWYdsp3mqWkv5QearZe70/edit?tab=t.0
-
-## 5. Recoverability
+## 4. Recoverability
 **Requirement:** "As an administrator, I want the system to automatically retry failed operations (such as transient network errors) to minimize manual intervention."
 
 **Verification Method:**
@@ -67,24 +51,30 @@ We simulated a transient failure during a discovery task and observed the retry 
   - Code check: `@celery_app.task(..., max_retries=3)` in `src/worker/tasks/discovery.py`.
   - Logs: `Task ... retry: Retry in 60s`.
 
-## 6. Availability (Must-Have)
-**Requirement:** "As a IT staff member, I want the CMDB service to be available at least 99.5% of business hours (08:00–18:00, Mon–Fri) so that I can rely on it during work hours."
-
-**Verification Method:** 
-The application is designed to be available when main.py is running.
-
-**Results:**
-- **Design:** The system architecture supports high availability.
-- **Status:** While we do not have long-term uptime logs or a monthly availability report for this iteration (due to the short project duration), the service has been stable during all development and testing phases.
-- **Evidence:** N/A (Confirmed by design, but no historical data available).
-
-## 7. Scalability (Should-Have)
-**Requirement:** "As an IT administrator, I want the system to handle at least 10,000 Configuration items without performance degradation so that it supports future growth."
+## 5. Usability (Should-Have)
+**Requirement:** "As an IT staff member, I want the Jira Asset Management interface to follow standard Jira UI conventions so that I can use the system without extra training."
 
 **Verification Method:**
-We analyzed the algorithmic complexity of the inventory lookup mechanism (`src.core.services.machine_inventory`).
+We utilized the **Peer Review Session** and **Customer Acceptance Test** as our usability study. The external peer review team (Team A27 reviewers) reviewed and a representative from the target user group (customer) installed and operated the system to verify use cases.
 
 **Results:**
-- **Analysis:** The inventory lookup code operates at a complexity of O(Groups). Since the client's inventory file is largely unstructured (defaulting to a single "ungrouped" or "all" group), the lookup effectively becomes **O(1)**.
-- **Conclusion:** Handling an inventory of 10,000 configuration items involves constant-time lookups for group metadata, meaning the system overhead is negligible regardless of the item count.
-- **Evidence:** Code review of `src/core/services/machine_inventory.py` confirms group-based dictionary access.
+- **Participants:** Peer review team members + Target Group Representative.
+- **Task:** Installation, Configuration, and execution of Use Cases UC-01 to UC-06.
+- **Feedback:** The reviewers explicitly noted: *"The installation process proved to be straightforward and intuitive, and the provided setup instructions were sufficient."*
+- **Outcome:** Users successfully navigated the Jira Assets interface and verified 5/6 use cases without requiring external intervention.
+- **Evidence:** See **Peer Review Feedback** document (Section: Installation Test). https://docs.google.com/document/d/13Q-Ir504-Rn-3FTx1VFe4_iWYdsp3mqWkv5QearZe70/edit?tab=t.0
+
+## 7. Maintainability (Must-Have)
+**Requirement:** "As a developer, I want all integration code and configuration documented and stored in GitHub so future teams have the opportunity to easily maintain and extend the solution."
+
+**Verification Method:** 
+Review of the project repository structure and documentation.
+
+**Results:**
+- **Repository:** All source code is committed to the shared GitHub repository.
+- **Documentation:** `README.md` covers installation;
+- **CI/CD:** GitHub Actions workflows are defined in `.github/actions`.
+- **Evidence:** 
+   -https://github.com/MadisJu/UT_CMDB
+
+
