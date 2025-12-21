@@ -22,7 +22,6 @@ We verified that all API clients enforce HTTPS/TLS usage.
 
 **Results:**
 - **Jira Connection:** The `JiraClient` is configured with `https://api.atlassian.com`. Requests fail if HTTP is attempted.
-- **Ansible WinRM:** Configured to use `https` scheme (port 5986) where available, or encrypted message transport.
 - **Evidence:** 
   - Source code check `src/core/integrations/jira_client.py`: `self.base_url = f"https://..."`
 
