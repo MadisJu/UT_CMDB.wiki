@@ -52,4 +52,4 @@ We utilized the **Peer Review Session** and **Customer Acceptance Test** as our 
 - **Task:** Installation, Configuration, and execution of Use Cases UC-01 to UC-06.
 - **Feedback:** The reviewers explicitly noted: *"The installation process proved to be straightforward and intuitive, and the provided setup instructions were sufficient."*
 - **Outcome:** Users successfully navigated the Jira Assets interface and verified 5/6 use cases without requiring external intervention.
-- **Evidence:** See **Peer Review Feedback** document (Section: Installation Test).
+- **Evidence:** See **Peer Review Feedback** document (Section: Installation Test). https://docs.google.com/document/d/13Q-Ir504-Rn-3FTx1VFe4_iWYdsp3mqWkv5QearZe70/edit?tab=t.0
